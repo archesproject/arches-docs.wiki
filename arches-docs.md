@@ -6,7 +6,9 @@ A separate branch is maintained for each minor release of Arches, from 2.1 to th
 
 In Read the Docs, the branch with the highest version number will be used for the "stable" build ([arches.readthedocs.io/en/stable](https://arches.readthedocs.io/en/stable)), while the `master` branch will be used for the "latest" build ([arches.readthedocs.io/en/latest](https://arches.readthedocs.io/en/latest)). 
 
-Any documentation for unreleased features should be committed to `master`. Any documentation updates for existing releases should be committed to the appropriate branch, and where applicable we use `git-cherry` to apply the commits to `master` as well.
+Any documentation for unreleased features should be committed to `master`. Any documentation updates for existing releases should be committed to the appropriate branch, and where applicable we use `git cherry-pick` to apply the commits to `master` as well.
+
+**Merging between version branches should not happen.**
 
 ## contributing
 
