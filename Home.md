@@ -58,6 +58,23 @@ In these examples there is a header (of any level) somewhere that is something l
     Arches Collector Workflow
     -------------------------
 
+## images with links to themselves
+
+If you want an image that is a hyperlink to the file itself, use a `figure` instead of an image. The figure is automatically turned into a link, however, it was **not turned into a link unless the height attribute was set** (even though that attribute is not used otherwise).
+
+    .. figure:: images/datamodel-arches-4.4.1-032119.svg
+        :height: 100px
+        :align: center
+
+        Data model showing only Arches models.
+
+Previously I had used
+
+    .. image:: images/datamodel-full-4.4.1-032119.svg
+        target: /_images/datamodel-full-4.4.1-032119.svg
+    
+and while this works on a local build, it doesn't work on RTD (ticket #120).
+
 ## resources
 
 + Arches code-base: https://github.com/archesproject/arches
