@@ -41,6 +41,23 @@ To update documentation for the current stable release, make a new branch from t
     
     you may want to delete the `_build` directory between builds of different versions, or if big changes have been made
 
+## links within the docs
+
+Use the `:ref:` directive to link to **any header anywhere in the docs**, doesn't matter what page it is on. Two examples:
+
+    See :ref:`Arches Collector Workflow` for more information.
+
+See [Arches Collector Workflow](https://arches.readthedocs.io/en/stable/using-arches-collector/#arches-collector-workflow) for more information.
+
+    See the :ref:`collector docs <Arches Collector Workflow>` for more information.
+
+See [collector docs](https://arches.readthedocs.io/en/stable/using-arches-collector/#arches-collector-workflow) for more information.
+
+In these examples there is a header (of any level) somewhere that is something like
+
+    Arches Collector Workflow
+    -------------------------
+
 ## resources
 
 + Arches code-base: https://github.com/archesproject/arches
