@@ -2,17 +2,17 @@ This repo holds the content that is published at https://arches.readthedocs.io, 
 
 ## branch/release versioning
 
-A separate branch is maintained for each minor release of Arches, from 2.1 to the current release. For more recent releases you will see branches for each micro release as well, but out-of-date minor release branches may not be maintain or published.
+A separate branch is maintained for each minor release of Arches, from 2.1 to the current release. For more recent releases you will see branches for each micro release as well, but out-of-date minor release branches may not be maintained or published.
 
 In Read the Docs, the branch with the highest version number will be used for the "stable" build ([arches.readthedocs.io/en/stable](https://arches.readthedocs.io/en/stable)), while the `master` branch will be used for the "latest" build ([arches.readthedocs.io/en/latest](https://arches.readthedocs.io/en/latest)). 
 
-Any documentation for unreleased features should be committed to `master`. Any documentation updates for existing releases should be committed to the appropriate branch, and where applicable we use `git cherry-pick` to apply the commits to `master` as well.
+Any documentation for unreleased features should be committed to `master`. Any documentation updates for existing releases should be committed to the appropriate branch, and where applicable we use `git cherry-pick` to apply specific commits to `master` as well.
 
-**Merging between version branches should not happen.**
+**Merging between version branches should never happen.**
 
 ## contributing
 
-We welcome documentation contributions. Please begin by forking this repo. If you aren't in the GitHub loop, feel free to add an [Issue](https://github.com/archesproject/arches-docs/issues) to this repo describing the changes that you'd like to see.
+We welcome documentation contributions. Please begin by forking this repo. If you aren't in the GitHub loop, feel free to simply add an [Issue](https://github.com/archesproject/arches-docs/issues) to this repo describing the changes that you'd like to see.
 
 To document new/unreleased features, make a branch off of `master`, commit your changes, and make a PR against `master`.
 
@@ -21,6 +21,8 @@ To update documentation for the current stable release, make a new branch from t
 ## make a local build
 
 + to install
+
+  first create a python virtual environment. then:
 
       git clone https://github.com/<your name>/arches-docs
       cd arches-docs
@@ -60,7 +62,7 @@ In these examples there is a header (of any level) somewhere that is something l
 
 ## images with links to themselves
 
-If you want an image that is a hyperlink to the file itself, use a `figure` instead of an image. The figure is automatically turned into a link, however, it was **not turned into a link unless the height attribute was set** (even though that attribute is not used otherwise).
+If you want an image that is a hyperlink to the file itself, use a `figure` instead of an image. The figure is automatically turned into a link, **but only if the height attribute is set** (even though that attribute is not used otherwise).
 
     .. figure:: images/datamodel-arches-4.4.1-032119.svg
         :height: 100px
@@ -68,7 +70,7 @@ If you want an image that is a hyperlink to the file itself, use a `figure` inst
 
         Data model showing only Arches models.
 
-Previously I had used
+Previously we had used
 
     .. image:: images/datamodel-full-4.4.1-032119.svg
         target: /_images/datamodel-full-4.4.1-032119.svg
