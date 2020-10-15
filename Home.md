@@ -114,5 +114,5 @@ and while this works on a local build, it does not work when published in RTD (h
 `#00781c` ![#00781c](https://via.placeholder.com/30/00781c/ffffff?text=4.3)
 `#006b19` ![#006b19](https://via.placeholder.com/30/006b19/ffffff?text=4.4)
 `#005a15` ![#005a15](https://via.placeholder.com/30/005a15/ffffff?text=5.0)
-`#00480e` ![#00480e](https://via.placeholder.com/30/00480e/ffffff?text=+)
+`#00480e` ![#00480e](https://via.placeholder.com/30/00480e/ffffff?text=5.1)
 `#003f0a` ![#003f0a](https://via.placeholder.com/30/003f0a/ffffff?text=+)
