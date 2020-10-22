@@ -85,13 +85,13 @@ Result: See the [collector docs](https://arches.readthedocs.io/en/stable/using-a
 
 ### images with links to themselves
 
-If you want an image that is a hyperlink to the file itself, use a `figure` instead of an image. The figure is automatically turned into a link, **but only if the height attribute is set** (even though that attribute does not seem to affect the height).
+If you want an image that is a hyperlink to the file itself, use a `figure` instead of an image. The figure is automatically turned into a link, **but only if a height or width attribute is set**.
 
     .. figure:: images/datamodel-arches-4.4.1-032119.svg
-        :height: 100px
+        :width: 100%
         :align: center
 
-        Data model showing only Arches models.
+        Data model showing only Arches models. (including a caption is optional but encouraged)
 
 Previously we had used
 
