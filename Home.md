@@ -13,6 +13,7 @@ We welcome content contributions. Please begin by forking this repo. Then consid
     - Make a new branch from `master`
         - Name it `master_<description of change>`, e.g. `master_update_installation_steps`
     - Commit your changes -- push to your repo
+        - Please put the ticket number your commit addresses in the commit message, e.g. "make small text update for #175"
     - Make a PR here against `master`.
 
 - **To update documentation for the current release (arches.readthedocs.io/en/stable)**
@@ -20,6 +21,7 @@ We welcome content contributions. Please begin by forking this repo. Then consid
     - Make a new branch from the highest numbered branch.
         - Name it `<branch number>_<description of change>`, e.g. `5.0_update_installation_steps`
     - Commit your changes -- push to your repo
+        - Please put the ticket number your commit addresses in the commit message, e.g. "make small text update for #175"
     - Make a PR against the original branch, e.g. `5.0`.
 
 - **To update documentation for new *and* stable releases**
@@ -33,7 +35,7 @@ We welcome content contributions. Please begin by forking this repo. Then consid
         - Name it `<branch number>_<description of change>`, e.g. `5.0_update_installation_steps`
     - Run `git cherry-pick <hash>` for each of hashes you have recorded -- push to your repo
     - Make 2 PRs in this repo:
-        - One will compare your `master_...` branch to this `master_` branch
+        - One will compare your `master_...` branch to this `master` branch
         - One will compare your `5.0_...` branch to this `5.0` branch
 
 Thank you!
