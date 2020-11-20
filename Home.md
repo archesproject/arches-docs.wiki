@@ -6,7 +6,11 @@ If you find a problem with the documentation, or feel that something is lacking,
 
 ## contributing
 
-We welcome content contributions. Please begin by forking this repo. Then consider whether your documentation contribution should be for the **current stable release** of Arches, for a **new/unreleased feature**, or for both. Because of our branch versioning system (see below), your answer will require slightly different workflows. If you are new to Github, and the answer is "both", then just follow the steps for new/unreleased features below, and we'll help you figure the rest out.
+We welcome content contributions. Please begin by forking this repo. To contribute you will make changes to your fork, and then make pull requests to ask that those changes be incorporated here.
+
+You can edit your fork either directly in Github (good for very small or non-complex edits) or by cloning and building the documentation locally (necessary for substantial edits).
+
+In either case, you'll need to consider whether your documentation contribution should be for the **current stable release** of Arches, for a **new/unreleased feature**, or for both. Because of our branch versioning system (see below), your answer will require slightly different workflows. If you are new to Github, and the answer is "both", then just follow the steps for new/unreleased features below, and we'll help you figure the rest out.
 
 - **To document new/unreleased features (arches.readthedocs.io/en/latest)**
 
@@ -70,7 +74,7 @@ Any documentation for unreleased features should be committed to `master`. Any d
 + to build a non-master version, checkout the appropriate branch
 
       git fetch --all
-      git checkout 4.1.1 origin/4.1.1
+      git branch 4.1.1 origin/4.1.1
       make html
     
     you may want to delete the `_build` directory between builds of different versions, or if big changes have been made
