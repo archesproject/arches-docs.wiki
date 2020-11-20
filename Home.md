@@ -1,39 +1,52 @@
 This repo holds the official Arches documentation, published at https://arches.readthedocs.io. It uses reStructuredText, built with Sphinx.
 
-## logging an issue
+## reporting an issue
 
-Feel free to add an [Issue](https://github.com/archesproject/arches-docs/issues) to this repo describing any problems you see in our documentation, or changes that you think would be beneficial. Add labels if appropriate.
-
-## branch/release versioning
-
-A separate branch is maintained for each minor release of Arches, from 2.1 to the current release.
-
-In Read the Docs, the branch with the highest version number will be used for the "stable" build ([arches.readthedocs.io/en/stable](https://arches.readthedocs.io/en/stable)), while the `master` branch will be used for the "latest" build ([arches.readthedocs.io/en/latest](https://arches.readthedocs.io/en/latest)). 
-
-Any documentation for unreleased features should be committed to `master`. Any documentation updates for existing releases should be committed to the appropriate branch, and where applicable we use `git cherry-pick` to apply specific commits to `master` as well.
-
-**Merging between version branches should never happen.**
+If you find a problem with the documentation, or feel that something is lacking, first look through the (existing issues](https://github.com/archesproject/arches-docs/issues) in this repo to see if someone has already reported the problem, and then add your input to the ticket (at least a thumbs up!). If no ticket exists for the problem, please [create a new one](https://github.com/archesproject/arches-docs/issues/new) and add as much detail as possible.
 
 ## contributing
 
-We welcome content contributions. Please begin by forking this repo. 
+We welcome content contributions. Please begin by forking this repo. Then consider whether your documentation contribution should be for the **current stable release** of Arches, for a **new/unreleased feature**, or for both. Because of our branch versioning system (see below), your answer will require slightly different workflows. If you are new to Github, and the answer is "both", then just follow the steps for new/unreleased features below, and we'll help you figure the rest out.
 
-- **To document new/unreleased features (latest)**
+- **To document new/unreleased features (arches.readthedocs.io/en/latest)**
 
     - Make a new branch from `master`
+        - Name it `master_<description of change>`, e.g. `master_update_installation_steps`
     - Commit your changes -- push to your repo
-    - Make a PR against `master`.
+    - Make a PR here against `master`.
 
-- **To update documentation for the current release (stable)**
+- **To update documentation for the current release (arches.readthedocs.io/en/stable)**
 
     - Make a new branch from the highest numbered branch.
-    - Name it something like `<version>_<description of change>`, e.g. `5.0_update_installation_steps`
+        - Name it `<branch number>_<description of change>`, e.g. `5.0_update_installation_steps`
     - Commit your changes -- push to your repo
-    - Make a PR against the original (highest numbered) branch.
+    - Make a PR against the original branch, e.g. `5.0`.
 
-    We can then `cherry-pick` those commits into `master` (or you can do so by branching from `master`, running `git cherry-pick <hash>`, and making a PR against `master`).
+- **To update documentation for new *and* stable releases**
+
+    - Make a new branch from `master`
+        - Name it `master_<description of change>`, e.g. `master_update_installation_steps`
+    - Commit your changes -- push to your repo
+    - Run `git reflog` and copy the hashes for all of the new commits you have made.
+    - Switch to the highest numbered branch
+    - Make a new branch
+        - Name it `<branch number>_<description of change>`, e.g. `5.0_update_installation_steps`
+    - Run `git cherry-pick <hash>` for each of hashes you have recorded -- push to your repo
+    - Make 2 PRs in this repo:
+        - One will compare your `master_...` branch to this `master_` branch
+        - One will compare your `5.0_...` branch to this `5.0` branch
 
 Thank you!
+
+## branch/release versioning
+
+A separate branch is maintained for each minor release of Arches, from 2.1 to the current release. This is mainly to play nice with Read the Docs, but also to allow discrete updates to specific documentation at any time. However, this means that **merging between version branches should never happen.**
+
+In Read the Docs, the branch with the highest version number will be used for the "stable" build ([arches.readthedocs.io/en/stable](https://arches.readthedocs.io/en/stable)), while the `master` branch will be used for the "latest" build ([arches.readthedocs.io/en/latest](https://arches.readthedocs.io/en/latest)).
+
+When a new release of Arches is made, we'll branch `master` off into a new numbered branch, and it will become the new "stable" documentation.
+
+Any documentation for unreleased features should be committed to `master`. Any documentation updates for existing releases should be committed to the appropriate branch, and where applicable we use `git cherry-pick` to apply specific commits to `master` as well.
     
 ## making a local build
 
@@ -73,15 +86,23 @@ Given that there is a header (of any level) somewhere in the documentation that 
 
 #### Example 1
 
-    See :ref:`Arches Collector Workflow` for more information.
+- reStructured Text
 
-Result: See [Arches Collector Workflow](https://arches.readthedocs.io/en/stable/using-arches-collector/#arches-collector-workflow) for more information.
+        See :ref:`Arches Collector Workflow` for more information.
+
+- Result
+
+    See [Arches Collector Workflow](https://arches.readthedocs.io/en/stable/using-arches-collector/#arches-collector-workflow) for more information.
 
 #### Example 2
 
-    See the :ref:`collector docs <Arches Collector Workflow>` for more information.
+- reStructured Text
 
-Result: See the [collector docs](https://arches.readthedocs.io/en/stable/using-arches-collector/#arches-collector-workflow) for more information.
+        See the :ref:`collector docs <Arches Collector Workflow>` for more information.
+
+- Result
+
+    See the [collector docs](https://arches.readthedocs.io/en/stable/using-arches-collector/#arches-collector-workflow) for more information.
 
 ### images with links to themselves
 
