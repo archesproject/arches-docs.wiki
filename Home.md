@@ -2,7 +2,7 @@ This repo holds the official Arches documentation, published at https://arches.r
 
 ## reporting an issue
 
-If you find a problem with the documentation, or feel that something is lacking, first look through the (existing issues](https://github.com/archesproject/arches-docs/issues) in this repo to see if someone has already reported the problem, and then add your input to the ticket (at least a thumbs up!). If no ticket exists for the problem, please [create a new one](https://github.com/archesproject/arches-docs/issues/new) and add as much detail as possible.
+If you find a problem with the documentation, or feel that something is lacking, first look through the [existing issues](https://github.com/archesproject/arches-docs/issues) in this repo to see if someone has already reported the problem, and then add your input to the ticket (at least a thumbs up!). If no ticket exists for the problem, please [create a new one](https://github.com/archesproject/arches-docs/issues/new) and add as much detail as possible.
 
 ## contributing
 
